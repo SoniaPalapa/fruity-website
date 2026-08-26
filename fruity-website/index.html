@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fruity — Fresh Cane Juice</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ───── Header ───── -->
+  <header>
+    <h2 class="logo">Fruity</h2>
+  </header>
+
+  <!-- ───── Main ───── -->
+  <main>
+
+    <!-- Navigation buttons -->
+    <button id="prevButton" class="wave" aria-label="Previous">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button id="nextButton" class="wave" aria-label="Next">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <!-- Big letter + cane overlay (fixed, above sections) -->
+    <div class="text">
+      <h1 class="h1">Pear</h1>
+      <div class="cane-image">
+        <img src="https://www.yudiz.com/codepen/fruity/cane.svg" alt="cane" />
+        <img
+          src="https://www.yudiz.com/codepen/fruity/Labels.jpg"
+          alt="labels"
+          class="cane-labels"
+        />
+      </div>
+    </div>
+
+    <!-- Scrolling fruit sections -->
+    <div class="section-container-main">
+      <div class="section-container">
+
+        <!-- Section 1 — Pear -->
+        <section class="section" id="section1">
+          <div class="fruit-images">
+            <div class="image-one fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/pear-one.png" alt="pear" />
+            </div>
+            <div class="image-two fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/pear-two.png" alt="pear" />
+            </div>
+            <div class="image-three fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/pear-three.png" alt="pear" />
+            </div>
+            <div class="image-four fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/pear-four.png" alt="pear" />
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2 — Apple -->
+        <section class="section" id="section2">
+          <div class="fruit-images">
+            <div class="image-one fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/apple-one.png" alt="apple" />
+            </div>
+            <div class="image-two fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/apple-two.png" alt="apple" />
+            </div>
+            <div class="image-three fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/apple-three.png" alt="apple" />
+            </div>
+            <div class="image-four fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/apple-four.png" alt="apple" />
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3 — Exotic -->
+        <section class="section" id="section3">
+          <div class="fruit-images">
+            <div class="image-one fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/exotic-one.png" alt="exotic" />
+            </div>
+            <div class="image-two fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/exotic-two.png" alt="exotic" />
+            </div>
+            <div class="image-three fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/exotic-three.png" alt="exotic" />
+            </div>
+            <div class="image-four fruit-image">
+              <img src="https://www.yudiz.com/codepen/fruity/exotic-four.png" alt="exotic" />
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
